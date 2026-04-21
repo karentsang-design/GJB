@@ -1,0 +1,9 @@
+{
+  "name": "Gan Jing Browser",
+  "short_name": "GJB",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": []
+}
